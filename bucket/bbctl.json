@@ -1,12 +1,12 @@
 {
-    "version": "1.5.0",
+    "version": "1.6.0",
     "architecture": {
         "64bit": {
-            "url": "https://bbctl.blackbuck.com/download/bbctl/v1.5.0/bbctl_1.5.0_windows_x86_64.zip",
+            "url": "https://bbctl.blackbuck.com/download/bbctl/v1.6.0/bbctl_1.6.0_windows_x86_64.zip",
             "bin": [
                 "bbctl.exe"
             ],
-            "hash": "cb9eae2ca795222d6af3c3d97caaae713b84626f611832d5aeb0155d851d8a56"
+            "hash": "d9d806b8ff4ddb3528fe72481417331721e393762418568832901fe2dc71f2b4"
         }
     },
     "homepage": "https://github.com/Blackbuck-LABS/bbctl",
